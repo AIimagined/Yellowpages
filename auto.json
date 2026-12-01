@@ -111,6 +111,10 @@
     "Apps & Utilities",
     "Desktop & Mobile Apps"
   ],
+  "Mathieu2301/TickWire": [
+    "Finance",
+    "Finance, Trading & Business"
+  ],
   "MaxMiksa/Autonomous-Company": [
     "AI Agents",
     "Multi-Agent Orchestration"
@@ -227,6 +231,10 @@
     "Finance",
     "Finance, Trading & Business"
   ],
+  "ftyguybiuiunhiuhniuu/fase": [
+    "Lists & Learning",
+    "Awesome Lists"
+  ],
   "google/agentmesh": [
     "MCP",
     "MCP Servers & Tools"
@@ -251,6 +259,10 @@
     "Lists & Learning",
     "Awesome Lists"
   ],
+  "hindsightai/hindsight": [
+    "AI Agents",
+    "Agent Memory & Knowledge Graphs"
+  ],
   "hotpath-rs/hotpath": [
     "Lists & Learning",
     "Awesome Lists"
@@ -258,10 +270,6 @@
   "howseen-ai/claude-motion-design": [
     "Media",
     "AI Video Generation & Agents"
-  ],
-  "htrftygbyun/ftgu": [
-    "Lists & Learning",
-    "Awesome Lists"
   ],
   "huggingface/aisheets": [
     "Data & ML",
