@@ -219,10 +219,6 @@
     "Finance",
     "Finance, Trading & Business"
   ],
-  "fadrfgdagt/nifg": [
-    "Lists & Learning",
-    "Awesome Lists"
-  ],
   "frankxai/awesome-motion-design-agent-skills": [
     "Lists & Learning",
     "Awesome Lists"
@@ -415,6 +411,10 @@
     "AI Coding",
     "Code Search, Review & Analysis"
   ],
+  "sfthtdy/sh8sh": [
+    "Lists & Learning",
+    "Awesome Lists"
+  ],
   "sherlock-project/sherlock": [
     "Security",
     "Security Tools"
@@ -426,6 +426,10 @@
   "skalesapp/skales": [
     "AI Agents",
     "Agent Frameworks & Assistants"
+  ],
+  "slimhq/slim": [
+    "Apps & Utilities",
+    "Terminal & CLI"
   ],
   "temporalio/skill-temporal-developer": [
     "AI Coding",
