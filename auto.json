@@ -19,6 +19,10 @@
     "Careers & Recruiting",
     "Hiring & Job Search"
   ],
+  "Anil-matcha/Nano-Banana-3-API": [
+    "Media",
+    "Image Generation & Editing"
+  ],
   "Anil-matcha/Uncensored-AI-API": [
     "LLM Tooling",
     "Gateways & Proxies"
@@ -355,6 +359,10 @@
     "Media",
     "AI Video Generation & Agents"
   ],
+  "oaisfoinago/sh8sh": [
+    "Lists & Learning",
+    "Awesome Lists"
+  ],
   "oasm-platform/open-asm": [
     "Security",
     "Security Tools"
@@ -410,10 +418,6 @@
   "reviu-dev/reviu": [
     "AI Coding",
     "Code Search, Review & Analysis"
-  ],
-  "sfthtdy/sh8sh": [
-    "Lists & Learning",
-    "Awesome Lists"
   ],
   "sherlock-project/sherlock": [
     "Security",
