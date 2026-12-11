@@ -3,6 +3,10 @@
     "Graphics & Animation",
     "Animation, Canvas & SVG"
   ],
+  "51bodila/all-uncensored-ai": [
+    "LLM Tooling",
+    "Local Models & Inference"
+  ],
   "ACE-Music/ACE-Step-1.5": [
     "Media",
     "Voice, Audio & Music"
@@ -158,10 +162,6 @@
   "Sunwood-ai-labs/hyperframes-motion-reel-skill": [
     "Media",
     "AI Video Generation & Agents"
-  ],
-  "aslfkmaofmo/knfr": [
-    "Lists & Learning",
-    "Awesome Lists"
   ],
   "borgmatic-collective/borgmatic": [
     "Automation & DevOps",
@@ -454,6 +454,10 @@
   "twentyhq/twenty": [
     "Business & GTM",
     "Sales & CRM"
+  ],
+  "ubugfkrn/infg": [
+    "Apps & Utilities",
+    "Terminal & CLI"
   ],
   "wainmann/agent-manager": [
     "AI Coding",
