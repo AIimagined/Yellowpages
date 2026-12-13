@@ -163,6 +163,10 @@
     "Media",
     "AI Video Generation & Agents"
   ],
+  "VoltAgent/claude-code-skills": [
+    "AI Coding",
+    "Skill Collections & Marketplaces"
+  ],
   "borgmatic-collective/borgmatic": [
     "Automation & DevOps",
     "DevOps & Infrastructure"
@@ -455,10 +459,6 @@
     "Business & GTM",
     "Sales & CRM"
   ],
-  "ubugfkrn/infg": [
-    "Apps & Utilities",
-    "Terminal & CLI"
-  ],
   "wainmann/agent-manager": [
     "AI Coding",
     "Coding Agents & CLIs"
@@ -470,6 +470,10 @@
   "whaleyxbt/claude-motion": [
     "Media",
     "AI Video Generation & Agents"
+  ],
+  "xixu-me/apds": [
+    "Apps & Utilities",
+    "Terminal & CLI"
   ],
   "yifanfeng97/Hyper-Extract": [
     "AI Agents",
