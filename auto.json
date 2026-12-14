@@ -199,6 +199,10 @@
     "AI Coding",
     "Coding Agents & CLIs"
   ],
+  "coworkinc/mailflare": [
+    "Email",
+    "Email Tools & Servers"
+  ],
   "cth9191/animate": [
     "Graphics & Animation",
     "Animation, Canvas & SVG"
@@ -394,6 +398,10 @@
   "onvoyage-ai/gtm-engineer-skills": [
     "Business & GTM",
     "Marketing & Growth"
+  ],
+  "open-agent-kernel/agent-kernel": [
+    "AI Agents",
+    "Agent Frameworks & Assistants"
   ],
   "pardnchiu/Agenvoy": [
     "AI Agents",
