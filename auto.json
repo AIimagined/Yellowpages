@@ -295,6 +295,10 @@
     "Graphics & Animation",
     "Animation, Canvas & SVG"
   ],
+  "inkeep/openknowledge": [
+    "AI Agents",
+    "Agent Memory & Knowledge Graphs"
+  ],
   "itlackey/akm": [
     "AI Agents",
     "Agent Memory & Knowledge Graphs"
@@ -400,6 +404,10 @@
     "Marketing & Growth"
   ],
   "open-agent-kernel/agent-kernel": [
+    "AI Agents",
+    "Agent Frameworks & Assistants"
+  ],
+  "openbot-hub/openbot": [
     "AI Agents",
     "Agent Frameworks & Assistants"
   ],
