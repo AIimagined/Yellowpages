@@ -287,6 +287,10 @@
     "Media",
     "AI Video Generation & Agents"
   ],
+  "huangserva/mj-serva-mcp": [
+    "Media",
+    "Image Generation & Editing"
+  ],
   "huggingface/aisheets": [
     "Data & ML",
     "Machine Learning"
