@@ -47,6 +47,10 @@
     "Media",
     "AI Video Generation & Agents"
   ],
+  "Bndrwe/bob": [
+    "Graphics & Animation",
+    "3D & WebGL"
+  ],
   "ClickHouse/ClickStack": [
     "LLM Tooling",
     "Observability & Evals"
@@ -170,6 +174,10 @@
   "VoltAgent/claude-code-skills": [
     "AI Coding",
     "Skill Collections & Marketplaces"
+  ],
+  "ZSeven-W/op-studio": [
+    "Web & Frontend",
+    "UI Components & Design"
   ],
   "borgmatic-collective/borgmatic": [
     "Automation & DevOps",
