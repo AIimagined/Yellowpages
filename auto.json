@@ -355,6 +355,10 @@
     "AI Coding",
     "Coding Agents & CLIs"
   ],
+  "meta-models/muse-inference": [
+    "LLM Tooling",
+    "Local Models & Inference"
+  ],
   "michaelshimeles/rstack": [
     "AI Coding",
     "Skills: Engineering & Workflow"
