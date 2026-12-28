@@ -491,6 +491,10 @@
     "Business & GTM",
     "Sales & CRM"
   ],
+  "us3ruseruseruser200/claude-motion": [
+    "Media",
+    "AI Video Generation & Agents"
+  ],
   "wainmann/agent-manager": [
     "AI Coding",
     "Coding Agents & CLIs"
@@ -498,10 +502,6 @@
   "wesammustafa/Claude-Code-Quest": [
     "Lists & Learning",
     "Courses & Guides"
-  ],
-  "whaleyxbt/claude-motion": [
-    "Media",
-    "AI Video Generation & Agents"
   ],
   "xixu-me/apds": [
     "Apps & Utilities",
